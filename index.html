@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Dashboard Prépa Marathon</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="lib/chart.js"></script>
+</head>
+<body>
+  <h1>Mon planning de préparation</h1>
+
+  <div id="chartContainer">
+    <canvas id="planChart"></canvas>
+  </div>
+
+  <h2>Modifier le planning</h2>
+  <form id="planForm">
+    <table id="planTable">
+      <thead>
+        <tr>
+          <th>Semaine</th>
+          <th>Distance (km)</th>
+          <th>Temps (h)</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <button type="button" id="addRow">Ajouter semaine</button>
+    <button type="submit">Enregistrer & comparer</button>
+  </form>
+
+  <h2>Différences</h2>
+  <pre id="diffOutput"></pre>
+
+  <script src="script.js"></script>
+</body>
+</html>
